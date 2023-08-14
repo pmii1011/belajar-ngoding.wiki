@@ -67,6 +67,10 @@ Learning path dalam dunia IT adalah perjalanan yang berkelanjutan dan menantang.
 
 Dalam dunia digital yang terus berkembang, pembuatan dan desain situs web telah menjadi bagian integral dari hampir semua bisnis dan inisiatif. HTML (Hypertext Markup Language) dan CSS (Cascading Style Sheets) adalah dua bahasa yang mendasari pembuatan halaman web modern. Dalam panduan ini, kita akan menjelaskan secara rinci tentang HTML dan CSS, bagaimana keduanya bekerja bersama, serta bagaimana Anda dapat memanfaatkannya untuk menciptakan situs web yang menarik dan responsif.
 
+## Yang Perlu disiapkan
+- Editor Teks: Pilih editor teks yang nyaman untuk Anda gunakan. Beberapa pilihan populer termasuk Visual Studio Code, Sublime Text, Atom, atau Notepad++ (untuk Windows).
+- Web Browser: Anda perlu beberapa web browser untuk menguji tampilan dan responsifitas situs web Anda. Paling tidak, instal Google Chrome dan Mozilla Firefox. Saat mengembangkan, pastikan untuk memeriksa tampilan di beberapa browser yang berbeda.
+
 ## Bagian 1: HTML - Membangun Struktur Konten
 HTML adalah bahasa markup yang digunakan untuk membuat struktur dan konten halaman web. Ini memungkinkan Anda menentukan elemen-elemen seperti teks, gambar, tautan, dan berbagai jenis media lainnya. Dalam pembelajaran HTML, ada beberapa konsep penting yang perlu dipahami:
 1. Elemen dan Tag

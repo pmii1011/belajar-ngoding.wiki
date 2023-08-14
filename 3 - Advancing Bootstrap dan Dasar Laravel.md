@@ -1,6 +1,7 @@
 # Pengembangan Web Responsif dengan Bootstrap Lanjutan: Menguasai Fitur-Fitur Canggih
 
 Dalam pengembangan web modern, kemampuan untuk menciptakan tampilan yang responsif dan menarik sangatlah penting. Bootstrap adalah kerangka kerja front-end yang kuat yang memungkinkan Anda mengembangkan situs web dengan cepat dan efisien. Setelah memahami dasar-dasar Bootstrap, saatnya mempelajari fitur-fitur canggih yang dapat meningkatkan kualitas dan keunggulan situs web Anda. Dalam panduan ini, kita akan menjelajahi fitur-fitur lanjutan Bootstrap dan bagaimana mengimplementasikannya dengan baik.
+
 ## Bagian 1: Customizing Bootstrap
 ### Override Gaya Bawaan
 
@@ -139,6 +140,90 @@ Bootstrap adalah alat yang kuat untuk pengembangan web responsif yang menarik. D
 # Memahami Dasar-Dasar Laravel: Panduan Lengkap untuk Pemula
 
 Laravel adalah salah satu kerangka kerja PHP paling populer untuk pengembangan web. Dengan fitur-fitur canggih, pengelolaan basis data yang efisien, dan tata letak yang jelas, Laravel memungkinkan para pengembang membuat aplikasi web yang kuat dan menarik dengan cepat. Dalam panduan ini, kami akan menjelaskan secara mendalam tentang dasar-dasar Laravel, termasuk instalasi, rute, kontroler, basis data, dan tampilan.
+
+## Yang Perlu Disiapkan
+### Instalaasi Composer
+Composer adalah manajer dependensi PHP yang digunakan untuk mengelola dependensi dalam proyek Laravel. Pastikan Anda telah menginstal Composer di komputer Anda.
+
+Instalasi Composer di Windows:
+* Unduh dan instal file Composer-Setup.exe dari https://getcomposer.org/download/.
+* Ikuti langkah-langkah instalasi yang ditampilkan di layar dengan benar.
+* Setelah instalasi selesai, buka command prompt atau PowerShell dan ketik `composer --version` untuk memastikan Composer terinstal dengan benar.
+
+Instalasi Composer di macOS dan Linux:
+* Buka terminal.
+* Jalankan perintah berikut untuk mengunduh installer Composer:
+
+```bash
+php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+```
+
+* Jalankan perintah berikut untuk memverifikasi tanda tangan SHA-384 dari installer:
+
+```bash
+php -r "if (hash_file('sha384', 'composer-setup.php') === 'e0012edf3e80b6978849f5eff0d4b4e4c79ff1609dd1e613307e16318854d24ae64f26d17af3ef0bf7cfb710ca74755a') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+```
+
+* Jalankan perintah berikut untuk menjalankan installer:
+
+```bash
+php composer-setup.php
+```
+
+* Jalankan perintah berikut untuk menghapus installer:
+
+```bash
+php -r "unlink('composer-setup.php');"
+```
+
+* Pindahkan file composer.phar yang dihasilkan ke direktori yang ada dalam variabel lingkungan PATH, seperti /usr/local/bin:
+
+```bash
+mv composer.phar /usr/local/bin/composer
+```
+
+* Jalankan perintah `composer --version` di terminal untuk memastikan Composer terinstal dengan benar.
+
+Setelah Anda berhasil menginstal Composer, Anda dapat menggunakan perintah composer di command prompt atau terminal untuk mengelola dependensi dalam proyek PHP Anda.
+
+### Kemampuan Membaca Dokumentasi
+[Dokumentasi resmi Laravel](https://laravel.com/docs) adalah sumber daya yang sangat berharga. Pelajari cara membaca dan memahami dokumentasi untuk memahami fitur dan komponen Laravel.
+
+### Instalasi Database menggunakan MySQL - XAMPP
+Laravel bekerja dengan berbagai sistem basis data, seperti MySQL, PostgreSQL, dan SQLite. Pada database MySQL biasanya menggunakan platform XAMPP.
+
+Instalasi XAMPP di Windows:
+
+- Unduh XAMPP: Kunjungi situs resmi XAMPP (https://www.apachefriends.org) dan unduh versi XAMPP yang sesuai untuk sistem Windows Anda.
+- Instal XAMPP: Jalankan installer yang Anda unduh dan ikuti langkah-langkah instalasi yang diberikan. Anda dapat memilih komponen yang ingin Anda instal, tetapi pastikan untuk memasukkan Apache, MySQL, dan PHP dalam instalasi.
+- Mulai Server: Setelah instalasi selesai, buka aplikasi XAMPP Control Panel yang diinstal bersama dengan XAMPP. Mulailah Apache dan MySQL dengan mengklik tombol "Start" di samping nama mereka.
+- Tes Instalasi: Buka web browser dan akses http://localhost/. Jika Anda melihat halaman selamat datang XAMPP, berarti instalasi berhasil.
+
+Instalasi XAMPP di macOS:
+- Unduh XAMPP: Kunjungi situs resmi XAMPP (https://www.apachefriends.org) dan unduh versi XAMPP untuk macOS.
+- Instal XAMPP: Buka file yang Anda unduh, seret aplikasi XAMPP ke folder "Applications", dan ikuti instruksi instalasi yang ditampilkan.
+- Mulai Server: Setelah instalasi selesai, buka XAMPP Control Panel yang terletak di folder "Applications". Mulailah Apache dan MySQL dengan mengklik tombol "Start" di samping nama mereka.
+- Tes Instalasi: Buka web browser dan akses http://localhost/. Jika Anda melihat halaman selamat datang XAMPP, berarti instalasi berhasil.
+
+Instalasi XAMPP di Linux:
+- Unduh XAMPP: Kunjungi situs resmi XAMPP (https://www.apachefriends.org) dan unduh versi XAMPP untuk Linux.
+- Pemberian Izin dan Eksekusi: Buka terminal dan navigasi ke direktori tempat Anda mengunduh berkas instalasi. Ubah izin berkas untuk menjadikannya eksekusi dengan perintah berikut:
+```bash
+chmod +x nama-berkas-instalasi.bin
+```
+- Instal XAMPP: Jalankan berkas instalasi dengan perintah berikut:
+```bash
+./nama-berkas-instalasi.bin
+```
+Ikuti instruksi instalasi yang ditampilkan di terminal.
+- Mulai Server: Setelah instalasi selesai, mulailah Apache dan MySQL dengan perintah berikut:
+```bash
+sudo /opt/lampp/lampp start
+```
+- Tes Instalasi: Buka web browser dan akses http://localhost/. Jika Anda melihat halaman selamat datang XAMPP, berarti instalasi berhasil.
+
+Setelah XAMPP terinstal, Anda dapat mengatur proyek Laravel Anda dalam folder "htdocs" (Windows) atau "htdocs" di dalam direktori XAMPP (macOS dan Linux) untuk mengembangkan dan menguji aplikasi Laravel secara lokal. Ingatlah bahwa ini hanya langkah awal, dan Anda perlu memasang Composer, Laravel, dan mengatur basis data untuk memulai pengembangan aplikasi Laravel dengan XAMPP.
+
 ## Bagian 1: Pengenalan kepada Laravel
 ### Apa itu Laravel?
 

@@ -1,6 +1,11 @@
 # Memahami Git dan GitHub: Panduan Lengkap untuk Pengembang Perangkat Lunak
 
 Dalam pengembangan perangkat lunak modern, pengelolaan kode sumber, kolaborasi, dan pelacakan perubahan adalah aspek penting. Git dan GitHub adalah alat yang sangat populer untuk melakukan tugas-tugas ini. Dalam panduan ini, kami akan menjelaskan secara mendalam tentang Git, GitHub, dan bagaimana kedua alat ini berperan dalam proses pengembangan perangkat lunak.
+
+## Yang Perlu Disiapkan
+- **Instalasi Git**: Unduh dan instal Git di komputer Anda. Anda dapat mengunduhnya dari situs resmi [Git](https://git-scm.com/downloads). Pastikan untuk mengikuti instruksi instalasi yang diberikan sesuai dengan sistem operasi Anda.
+- **Akun GitHub**: Daftar akun di [GitHub](https://github.com/) jika Anda belum memiliki satu. Ini akan menjadi tempat Anda menyimpan dan berbagi repositori proyek Anda.
+
 ## Bagian 1: Pengenalan kepada Git dan GitHub
 ### Apa itu Git?
 
@@ -63,6 +68,10 @@ Git dan GitHub adalah alat yang luar biasa dalam dunia pengembangan perangkat lu
 # Bootstrap: Panduan Lengkap untuk Pengembangan Web Responsif
 
 Dalam era digital yang terus berkembang, pengembangan web responsif adalah suatu keharusan. Bootstrap adalah kerangka kerja front-end yang populer yang memungkinkan pengembang untuk dengan mudah membuat situs web yang menarik dan responsif. Dalam panduan ini, kita akan menjelaskan secara rinci tentang Bootstrap, bagaimana menggunakannya, dan mengapa itu penting dalam pengembangan web modern.
+
+## Yang Perlu Disiapkan
+- **Dokumentasi Resmi Bootstrap**: [Dokumentasi resmi Bootstrap](https://getbootstrap.com/docs/) adalah sumber daya yang sangat berharga. Pelajari bagaimana cara membaca dan mengartikan dokumentasi untuk memahami penggunaan komponen dan fitur Bootstrap.
+- **Instalasi Bootstrap**: Anda dapat menggunakan Bootstrap dengan dua cara: mengunduh dan menyertakan file Bootstrap di proyek Anda atau menggunakan Bootstrap yang di-host oleh CDN (Content Delivery Network). Pilih salah satu metode ini sesuai dengan kebutuhan Anda.
 ## Bagian 1: Pengenalan kepada Bootstrap
 ### Apa itu Bootstrap?
 
