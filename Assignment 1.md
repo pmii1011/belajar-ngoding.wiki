@@ -12,7 +12,7 @@
 
 ## Ketentuan Upload
 
-- Dikumpulkan di repo [Belajar Ngoding](https://github.com/pmii1011/belajar-ngoding) pada folder Assignment, silahkan buat folder dengan nama masing-masing dan buat folder "Pertemuan 1"
-- Pengumpulan dilakukan dengan _pull request_. Tata cara pull request dijelaskan pada [halaman ini](https://github.com/pmii1011/belajar-ngoding/wiki/Cara-Pull-Request).
+- Dikumpulkan di link [Belajar Ngoding](https://drive.google.com/drive/folders/1QNGYLDe9__MTuo9kJ6uiB3gPso2WILqt) pada folder Assignment, silahkan buat folder dengan nama masing-masing dan buat folder "Pertemuan 1"
+- Isi dari folder berupa source code, dan screenshot program kemudian di compress ke dalam bentuk zip
 - Konfirmasi ke grup untuk dikoreksi
 - Jika ada komentar segera perbaiki lalu kumpulkan lagi
