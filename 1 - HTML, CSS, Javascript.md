@@ -10,6 +10,11 @@ Belajar HTML, CSS, dan JavaScript (JS) adalah langkah awal yang fantastis untuk 
 
 - **JavaScript (JS)**: Berperan seperti sistem listrik yang membuat rumah berfungsi, JS menambahkan interaktivitas dan dinamisme ke halaman web. Ia memungkinkan elemen web untuk bereaksi terhadap tindakan pengguna dan menjalankan berbagai fungsi.
 
+## Yang Perlu disiapkan
+
+- Editor Teks: Pilih editor teks yang nyaman untuk Anda gunakan. Beberapa pilihan populer termasuk Visual Studio Code, Sublime Text, Atom, atau Notepad++ (untuk Windows).
+- Web Browser: Anda perlu beberapa web browser untuk menguji tampilan dan responsifitas situs web Anda. Paling tidak, instal Google Chrome dan Mozilla Firefox. Saat mengembangkan, pastikan untuk memeriksa tampilan di beberapa browser yang berbeda.
+
 ## **HTML**
 
 HTML atau kepanjangan dari HyperText Markup Language adalah bahasa markup standar yang digunakan untuk membangun struktur halaman web.
@@ -134,7 +139,7 @@ p {
 
 #### **Menulis aturan styling**
 
-![styling](/assets/stylesheet.png)
+![styling](assets/stylesheet.png)
 
 **Selector CSS: Memilih Elemen untuk Di-Style**
 **Selector CSS** adalah pola khusus yang digunakan untuk **memilih** elemen tertentu atau kelompok elemen dalam dokumen HTML yang ingin Anda **terapkan gaya** menggunakan CSS. Dengan selector, Anda dapat menentukan elemen mana yang akan diubah tampilannya, seperti warna, font, ukuran, atau layout.
