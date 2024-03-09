@@ -15,6 +15,8 @@ Belajar HTML, CSS, dan JavaScript (JS) adalah langkah awal yang fantastis untuk 
 - Editor Teks: Pilih editor teks yang nyaman untuk Anda gunakan. Beberapa pilihan populer termasuk Visual Studio Code, Sublime Text, Atom, atau Notepad++ (untuk Windows).
 - Web Browser: Anda perlu beberapa web browser untuk menguji tampilan dan responsifitas situs web Anda. Paling tidak, instal Google Chrome dan Mozilla Firefox. Saat mengembangkan, pastikan untuk memeriksa tampilan di beberapa browser yang berbeda.
 
+Video tutorial instalasi kode editor Visual Studio Code : https://youtu.be/2I3wZ8mlT0E?si=Js5UYgpWorQfnPzO
+
 ## **HTML**
 
 HTML atau kepanjangan dari HyperText Markup Language adalah bahasa markup standar yang digunakan untuk membangun struktur halaman web.
@@ -23,9 +25,13 @@ Mirip seperti kerangka bangunan, HTML tidak langsung menentukan tampilan visual,
 
 HTML menggunakan tag, yang merupakan instruksi khusus diapit oleh kurung sudut (`<` dan `>`), untuk mendefinisikan elemen-elemen.
 
-Berikut beberapa jenis elemen HTML yang umum digunakan:
-
 **1. Elemen Struktur**
+
+Konstruksi dasar sebuah halaman HTML
+
+![html](assets/html.webp)
+
+Berikut beberapa jenis elemen HTML yang umum digunakan:
 
 - `<html>` : Elemen root yang menandakan awal dan akhir dokumen HTML.
 - `<head>` : Berisi informasi tentang halaman web, seperti judul dan meta data, namun tidak ditampilkan di browser.
@@ -61,6 +67,9 @@ Dalam HTML, setiap elemen umumnya memiliki tag pembuka dan tag penutup. **Tag pe
 <p>Ini adalah paragraf.</p>
 ```
 
+Contoh pengorganisasian konten dalam halaman HTML
+![page](assets/halaman-konten.jpeg)
+
 **Link belajar HTML: https://www.w3schools.com/html/**
 
 ## **CSS**
@@ -68,74 +77,6 @@ Dalam HTML, setiap elemen umumnya memiliki tag pembuka dan tag penutup. **Tag pe
 CSS (Cascading Style Sheets) adalah bahasa stylesheet yang digunakan untuk mengendalikan tampilan dan presentasi dari dokumen web yang ditulis dengan HTML atau XML.
 
 Mirip seperti halnya kita mengatur gaya busana dan dekorasi rumah, CSS memungkinkan kita untuk menentukan warna, font, ukuran, layout, dan berbagai aspek visual lainnya dari halaman web.
-
-Ada tiga cara umum untuk **menerapkan styling CSS ke dalam file HTML**:
-
-**1. Inline Styles:**
-
-- Gaya diterapkan **langsung di dalam tag HTML** menggunakan atribut `style`.
-
-Contoh:
-
-```html
-<p style="color: red; font-weight: bold;">This text is red and bold.</p>
-```
-
-- Kelebihan: Mudah digunakan untuk gaya unik pada elemen tertentu.
-- Kekurangan: Code menjadi tidak terorganisir dan sulit dimaintain, tidak disarankan untuk penggunaan dalam skala besar.
-
-**2. Internal Styles:**
-
-- Gaya ditulis di dalam **tag `<style>`** yang **ditempatkan di dalam tag `<head>`** file HTML Anda.
-
-Contoh:
-
-```html
-<head>
-  <style>
-    p {
-      color: red;
-      font-weight: bold;
-    }
-  </style>
-</head>
-<body>
-  <p>This text is red and bold.</p>
-</body>
-```
-
-- Kelebihan: Lebih terorganisir daripada inline styles, cocok untuk gaya yang diterapkan ke beberapa elemen dalam file HTML yang sama.
-- Kekurangan: Gaya hanya berlaku untuk file HTML tersebut, tidak bisa digunakan berulang kali di halaman web lain.
-
-**3. External Stylesheets:**
-
-- Gaya ditulis dalam **file terpisah dengan ekstensi `.css`**.
-- File tersebut kemudian **dihubungkan ke file HTML** menggunakan tag `<link>` di dalam tag `<head>`.
-
-Contoh:
-
-File HTML (index.html):
-
-```html
-<head>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <p>This text will be styled based on the rules in style.css.</p>
-</body>
-```
-
-File CSS (style.css):
-
-```css
-p {
-  color: red;
-  font-weight: bold;
-}
-```
-
-- **Kelebihan:** Metode yang paling disarankan, gaya dapat digunakan kembali di banyak file HTML yang berbeda, membuat code lebih terorganisir dan mudah dimaintain.
-- **Kekurangan:** Membutuhkan file tambahan, menambah sedikit kompleksitas.
 
 #### **Menulis aturan styling**
 
@@ -252,6 +193,74 @@ body {
 - Lakukan eksperimen dengan berbagai properti dan nilai CSS untuk melihat efeknya pada elemen yang dipilih.
 - Gunakan browser developer tools untuk membantu melihat dan memodifikasi style CSS secara langsung.
 - Cari inspirasi dari website lain yang memiliki desain menarik dan pelajari bagaimana mereka menggunakan CSS.
+
+Ada tiga cara umum untuk **menerapkan styling CSS ke dalam file HTML**:
+
+**1. Inline Styles:**
+
+- Gaya diterapkan **langsung di dalam tag HTML** menggunakan atribut `style`.
+
+Contoh:
+
+```html
+<p style="color: red; font-weight: bold;">This text is red and bold.</p>
+```
+
+- Kelebihan: Mudah digunakan untuk gaya unik pada elemen tertentu.
+- Kekurangan: Code menjadi tidak terorganisir dan sulit dimaintain, tidak disarankan untuk penggunaan dalam skala besar.
+
+**2. Internal Styles:**
+
+- Gaya ditulis di dalam **tag `<style>`** yang **ditempatkan di dalam tag `<head>`** file HTML Anda.
+
+Contoh:
+
+```html
+<head>
+  <style>
+    p {
+      color: red;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <p>This text is red and bold.</p>
+</body>
+```
+
+- Kelebihan: Lebih terorganisir daripada inline styles, cocok untuk gaya yang diterapkan ke beberapa elemen dalam file HTML yang sama.
+- Kekurangan: Gaya hanya berlaku untuk file HTML tersebut, tidak bisa digunakan berulang kali di halaman web lain.
+
+**3. External Stylesheets:**
+
+- Gaya ditulis dalam **file terpisah dengan ekstensi `.css`**.
+- File tersebut kemudian **dihubungkan ke file HTML** menggunakan tag `<link>` di dalam tag `<head>`.
+
+Contoh:
+
+File HTML (index.html):
+
+```html
+<head>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <p>This text will be styled based on the rules in style.css.</p>
+</body>
+```
+
+File CSS (style.css):
+
+```css
+p {
+  color: red;
+  font-weight: bold;
+}
+```
+
+- **Kelebihan:** Metode yang paling disarankan, gaya dapat digunakan kembali di banyak file HTML yang berbeda, membuat code lebih terorganisir dan mudah dimaintain.
+- **Kekurangan:** Membutuhkan file tambahan, menambah sedikit kompleksitas.
 
 **Link belajar CSS: https://www.w3schools.com/css/**
 
