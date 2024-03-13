@@ -19,7 +19,7 @@ Kelas ini ditujukan untuk yang ingin membuat website sederhana dengan fungsi yan
 - [Wordpress](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-2-Wordpress)
 
 ### Daftar Tugas
-- [Beginner Assignment 1](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-Assignment-1)
+- [Assignment 1](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-Assignment-1)
 
 ## Kelas Advanced
 Kelas ini ditujukan untuk yang ingin mendalami website yang lebih kompleks dan dengan fungsi yang lebih lengkap dan fleksibel untuk diubah.
