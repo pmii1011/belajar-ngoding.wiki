@@ -10,7 +10,9 @@
   - Portofolio riwayat hasil karya
   - Minat / hobi
   - Tentang saya
-- Dibuat dengan HTML CSS dan JS
+- Dibuat dengan WordPress
+- Tidak diperbolehkan menggunakan plugin Elementor/page builder lainnya
+- Boleh menggunakan custom HTML/CSS
 
 ## Ketentuan Upload
 
