@@ -25,7 +25,7 @@ Mirip seperti kerangka bangunan, HTML tidak langsung menentukan tampilan visual,
 
 HTML menggunakan tag, yang merupakan instruksi khusus diapit oleh kurung sudut (`<` dan `>`), untuk mendefinisikan elemen-elemen.
 
-**1. Elemen Struktur**
+### **1. Elemen Struktur**
 
 Konstruksi dasar sebuah halaman HTML
 
@@ -37,7 +37,7 @@ Berikut beberapa jenis elemen HTML yang umum digunakan:
 - `<head>` : Berisi informasi tentang halaman web, seperti judul dan meta data, namun tidak ditampilkan di browser.
 - `<body>` : Berisi konten utama halaman web yang akan ditampilkan di browser.
 
-**2. Elemen Konten**
+### **2. Elemen Konten**
 
 - `<h1>` - `<h6>`: Elemen untuk judul dengan berbagai ukuran (h1 terbesar, h6 terkecil)
 - `<p>` : Mendefinisikan sebuah paragraf.
@@ -48,12 +48,12 @@ Berikut beberapa jenis elemen HTML yang umum digunakan:
 - `<img>` : Menampilkan gambar.
 - `<a>` : Mendefinisikan link (tautan) ke halaman web lain atau sumber lainnya.
 
-**3. Elemen Formulir:**
+### **3. Elemen Formulir:**
 
 - `<form>` : Mendefinisikan formulir untuk mengumpulkan input pengguna. - `<input>` : Elemen input seperti text box, password field, checkbox, dan lain-lain.
 - `<button>`: Mendefinisikan tombol untuk submit formulir atau menjalankan aksi tertentu.
 
-**4. Elemen Multimedia:**
+### **4. Elemen Multimedia:**
 
 - `<video>` : Menampilkan video.
 - `<audio>`: Menampilkan audio.
@@ -78,14 +78,14 @@ CSS (Cascading Style Sheets) adalah bahasa stylesheet yang digunakan untuk menge
 
 Mirip seperti halnya kita mengatur gaya busana dan dekorasi rumah, CSS memungkinkan kita untuk menentukan warna, font, ukuran, layout, dan berbagai aspek visual lainnya dari halaman web.
 
-#### **Menulis aturan styling**
+### **Menulis aturan styling**
 
 ![styling](assets/stylesheet.png)
 
 **Selector CSS: Memilih Elemen untuk Di-Style**
 **Selector CSS** adalah pola khusus yang digunakan untuk **memilih** elemen tertentu atau kelompok elemen dalam dokumen HTML yang ingin Anda **terapkan gaya** menggunakan CSS. Dengan selector, Anda dapat menentukan elemen mana yang akan diubah tampilannya, seperti warna, font, ukuran, atau layout.
 
-**Jenis-jenis Selector:**
+### **Jenis-jenis Selector:**
 
 1. **Selector berdasarkan tag (type selector):**
 
@@ -106,7 +106,7 @@ Mirip seperti halnya kita mengatur gaya busana dan dekorasi rumah, CSS memungkin
 5. **Universal selector:**
    - Memilih semua elemen (tidak disarankan untuk digunakan karena kurang spesifik dan dapat memengaruhi kinerja). Contoh: `*`.
 
-## Contoh-contoh Styling CSS
+### **Contoh-contoh Styling CSS**
 
 Berikut beberapa contoh untuk menunjukkan berbagai macam style yang dapat diterapkan menggunakan CSS:
 
@@ -194,6 +194,7 @@ body {
 - Gunakan browser developer tools untuk membantu melihat dan memodifikasi style CSS secara langsung.
 - Cari inspirasi dari website lain yang memiliki desain menarik dan pelajari bagaimana mereka menggunakan CSS.
 
+### **Menerapkan styling CSS ke HTML**
 Ada tiga cara umum untuk **menerapkan styling CSS ke dalam file HTML**:
 
 **1. Inline Styles:**
@@ -265,10 +266,7 @@ p {
 **Link belajar CSS: https://www.w3schools.com/css/**
 
 ## **Javascript**
-
-## Dasar Pemrograman JavaScript
-
-**1. Pengenalan JavaScript:**
+### **1. Pengenalan JavaScript:**
 
 - **Apa itu JavaScript?**
 
@@ -293,7 +291,7 @@ JavaScript digunakan untuk:
   - **Validasi formulir:** Anda dapat menggunakan JavaScript untuk memastikan bahwa pengguna memasukkan data yang benar dalam formulir.
   - **Interaksi pengguna:** Anda dapat menggunakan JavaScript untuk membuat website Anda lebih interaktif, seperti tombol yang berubah warna saat diklik.
 
-**2. Dasar-dasar Pemrograman:**
+### **2. Dasar-dasar Pemrograman:**
 
 - **Variabel dan tipe data**
 
@@ -361,18 +359,18 @@ function sayHello() {
 sayHello(); // Memanggil fungsi
 ```
 
-**3. JavaScript di Web: DOM dan Event Handling Untuk Membangun Interaktivitas di Web**
+### **3. JavaScript di Web: DOM dan Event Handling Untuk Membangun Interaktivitas di Web**
 
 DOM (**Document Object Model**) dan Event Handling adalah konsep fundamental dalam pengembangan web dengan JavaScript yang memungkinkan Anda membuat halaman web yang dinamis dan interaktif. Mari kita bahas keduanya secara detail:
 
-**1. DOM (Document Object Model):**
+#### **1. DOM (Document Object Model):**
 
 DOM adalah representasi berjenjang berstruktur pohon dari sebuah halaman web. Ini memudahkan JavaScript untuk mengakses, memodifikasi, dan berinteraksi dengan elemen HTML, CSS, dan konten halaman.
 
 - **Seperti Pohon Struktur:** Bayangkan halaman web sebagai pohon, di mana elemen teratas adalah HTML dan elemen lain bersarang di dalamnya, membentuk struktur hierarki.
 - **Akses Elemen:** JavaScript menyediakan metode untuk mengakses elemen DOM tersebut, seperti `getElementById`, `getElementsByTagName`, `querySelector`, dan `querySelectorAll`.
 
-**2. Contoh Struktur DOM:**
+#### **2. Contoh Struktur DOM:**
 
 ```html
 <!DOCTYPE html>
@@ -391,7 +389,7 @@ DOM adalah representasi berjenjang berstruktur pohon dari sebuah halaman web. In
 - Elemen teratas adalah `<html>`.
 - Elemen `<h1>`, `<p>`, dan `<button>` adalah elemen turunan dari `<body>`, dan seterusnya.
 
-**3. Akses Elemen DOM (Contoh):**
+#### **3. Akses Elemen DOM (Contoh):**
 
 ```javascript
 const h1 = document.getElementById('judul'); // Akses elemen h1 dengan ID "judul"
@@ -399,7 +397,7 @@ const paragraphs = document.getElementsByTagName('p'); // Dapatkan semua elemen 
 const button = document.querySelector('button'); // Cari elemen button pertama
 ```
 
-**4. Manipulasi Elemen DOM:**
+#### **4. Manipulasi Elemen DOM:**
 
 Setelah mengakses elemen, Anda dapat memanipulasinya dengan berbagai cara:
 
@@ -408,7 +406,7 @@ Setelah mengakses elemen, Anda dapat memanipulasinya dengan berbagai cara:
 - **style.** properti: Mengubah gaya elemen (misalnya, `style.color = "red"`).
 - **classList:** Menambahkan, menghapus, atau mengubah class pada elemen.
 
-**5. Contoh Manipulasi Elemen DOM:**
+#### **5. Contoh Manipulasi Elemen DOM:**
 
 ```javascript
 h1.innerHTML = 'Judul Baru'; // Ubah konten h1
@@ -417,21 +415,21 @@ button.style.backgroundColor = 'blue'; // Ubah warna background button
 button.classList.add('active'); // Tambahkan class "active" ke button
 ```
 
-**6. Event Handling:**
+#### **6. Event Handling:**
 
 Event Handling adalah proses menangani tindakan pengguna dan peristiwa yang terjadi pada halaman web. JavaScript memungkinkan Anda untuk "mendengarkan" peristiwa ini dan menjalankan kode tertentu sebagai tanggapan, membuat halaman web interaktif.
 
-**7. Menambahkan Event Listener:**
+#### **7. Menambahkan Event Listener:**
 
 Untuk mendengarkan suatu event, Anda dapat menggunakan method `addEventListener` pada elemen DOM.
 
-**Syntax:** `element.addEventListener(event, function, useCapture)`
+#### **Syntax:** `element.addEventListener(event, function, useCapture)`
 
 - **event:** Nama event (misalnya, "click", "mouseover", "submit").
 - **function:** Fungsi yang akan dijalankan ketika event terjadi.
 - **useCapture** (opsional): Boolean yang menentukan apakah event listener dijalankan dalam capture phase atau bubbling phase (biasanya diabaikan).
 
-**8. Contoh Event Handling:**
+#### **8. Contoh Event Handling:**
 
 ```html
 <button id="myButton">Klik Saya!</button>
@@ -451,7 +449,7 @@ Untuk mendengarkan suatu event, Anda dapat menggunakan method `addEventListener`
 - Kemudian, method `addEventListener` digunakan untuk "mendengarkan" event "click" pada button.
 - Ketika button diklik, fungsi anonim yang didefinisikan di dalam `addEventListener` akan dijalankan, menampilkan alert "Button diklik!".
 
-**9. Event Umum Digunakan:**
+#### **9. Event Umum Digunakan:**
 
 - **click:** Ketika elemen diklik.
 - **mouseover:** Ketika mouse berada di atas elemen.
@@ -461,7 +459,7 @@ Untuk mendengarkan suatu event, Anda dapat menggunakan method `addEventListener`
 - **keyup:** Ketika tombol keyboard dilepas.
 - dan masih banyak lagi.
 
-**10. Contoh Tambahan:**
+#### **10. Contoh Tambahan:**
 
 ```html
 <p id="myText">Ini adalah paragraf.</p>

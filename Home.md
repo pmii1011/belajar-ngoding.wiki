@@ -15,7 +15,7 @@ Selain itu, terdapat materi Pengetahuan Dasar yang dapat menjadi panduan dalam b
 Kelas ini ditujukan untuk yang ingin membuat website sederhana dengan fungsi yang statis dan dengan kustomisasi yang tidak terlalu banyak.
 
 ### Daftar Materi
-- [HTML, CSS, Javascript](https://github.com/pmii1011/belajar-ngoding/wiki/Basic-1-HTML,-CSS,-Javascript)
+- [HTML, CSS](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-1-HTML-dan-CSS)
 - [Wordpress](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-2-Wordpress)
 
 ### Daftar Tugas
@@ -25,7 +25,7 @@ Kelas ini ditujukan untuk yang ingin membuat website sederhana dengan fungsi yan
 Kelas ini ditujukan untuk yang ingin mendalami website yang lebih kompleks dan dengan fungsi yang lebih lengkap dan fleksibel untuk diubah.
 
 ### Daftar Materi
-- [HTML, CSS, Javascript](https://github.com/pmii1011/belajar-ngoding/wiki/Basic-1-HTML,-CSS,-Javascript)
+- [HTML, CSS, Javascript](https://github.com/pmii1011/belajar-ngoding/wiki/Advanced-1-HTML,-CSS,-Javascript)
 - [PHP](https://github.com/pmii1011/belajar-ngoding/wiki/Advanced-2-PHP)
 - [Git Github dan Bootstraps](https://github.com/pmii1011/belajar-ngoding/wiki/Advanced-3-Git-Github-dan-Bootstrap)
 - [Advancing Bootstrap, Perkenalan Laravel](https://github.com/pmii1011/belajar-ngoding/wiki/Advanced-4-Advancing-Bootstrap-dan-Dasar-Laravel)

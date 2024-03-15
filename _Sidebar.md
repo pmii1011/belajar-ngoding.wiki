@@ -7,12 +7,12 @@
   - [Cara Pull Request](https://github.com/pmii1011/belajar-ngoding/wiki/Basic-Cara-Pull-Request)
 
 * Beginner
-  - [HTML, CSS, Javascript](https://github.com/pmii1011/belajar-ngoding/wiki/Basic-1-HTML,-CSS,-Javascript)
+  - [HTML, CSS](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-1-HTML,-CSS,-Javascript)
   - [Wordpress](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-2-Wordpress)
   - [Assignment 1](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-Assignment-1)
 
 * Advanced
-  - [HTML, CSS, Javascript](https://github.com/pmii1011/belajar-ngoding/wiki/Basic-1-HTML,-CSS,-Javascript)
+  - [HTML, CSS, Javascript](https://github.com/pmii1011/belajar-ngoding/wiki/Advanced-1-HTML,-CSS,-Javascript)
   - [PHP](https://github.com/pmii1011/belajar-ngoding/wiki/Advanced-2-PHP)
   - [Git Github dan Bootstraps](https://github.com/pmii1011/belajar-ngoding/wiki/Advanced-3-Git-Github-dan-Bootstrap)
   - [Advancing Bootstrap, Perkenalan Laravel](https://github.com/pmii1011/belajar-ngoding/wiki/Advanced-4-Advancing-Bootstrap-dan-Dasar-Laravel)
