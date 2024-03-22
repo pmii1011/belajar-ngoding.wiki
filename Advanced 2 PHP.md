@@ -166,6 +166,122 @@ $email = $_POST["email"];
 ?>
 ```
 
+## Cara Menjalankan File PHP di XAMPP
+
+**Persiapan:**
+
+1. **Pastikan XAMPP Berjalan:** Pastikan XAMPP sudah terinstal dan berjalan di komputer Anda. Anda dapat memverifikasinya dengan membuka **XAMPP Control Panel**. Modul Apache dan MySQL harus dalam keadaan aktif (biasanya ditandai dengan tombol hijau).
+2. **Temukan File PHP Anda:** Simpan file PHP Anda dengan ekstensi `.php` di dalam folder di direktori instalasi XAMPP Anda. Direktori root dokumen default untuk XAMPP adalah `C:\xampp\htdocs` pada sistem Windows.
+
+**Menjalankan Script:**
+
+1. **Buka Peramban Web Anda:** Buka peramban web pilihan Anda.
+2. **Akses File di Bilah Alamat:** Di bilah alamat, ketik `http://localhost/nama_file_anda.php` (ganti `nama_file_anda.php` dengan nama file PHP script Anda).
+
+- **Contoh:** Jika file Anda bernama `tes.php` dan terletak di direktori root dokumen default (`C:\xampp\htdocs`), Anda akan memasukkan `http://localhost/tes.php` di bilah alamat.
+
+3. **Tekan Enter:** Tekan Enter pada keyboard Anda.
+
+**Penjelasan:**
+
+- Dengan memasukkan `http://localhost/` di bilah alamat, Anda memberitahu peramban untuk mengakses situs web default yang dihosting oleh server Apache XAMPP.
+- Jalur tambahan (`/nama_file_anda.php`) menentukan file PHP spesifik yang ingin Anda jalankan.
+
+**Catatan Tambahan:**
+
+- XAMPP secara otomatis menguraikan kode PHP saat Anda mengakses file dengan ekstensi `.php` melalui `localhost`.
+- Anda dapat mengatur file proyek Anda di dalam subfolder di bawah direktori root. Sesuaikan saja jalurnya di bilah alamat sesuai dengan itu (contohnya, `http://localhost/proyek_saya/nama_file_anda.php`).
+- Jika Anda menemukan kesalahan, periksa kembali sintaks kode Anda dan pastikan jalur file sudah benar. Anda juga dapat melihat pesan error di konsol developer peramban Anda untuk troubleshoot.
+
+## Menghubungkan PHP dengan MySQL di XAMPP
+
+**Langkah-langkah:**
+
+**1. Persiapan:**
+
+- Pastikan XAMPP sudah terinstal di komputer Anda.
+- Jalankan XAMPP dan pastikan Apache dan MySQL sudah aktif.
+- Buat database MySQL baru di phpMyAdmin.
+- Catat nama database, username, dan password yang Anda gunakan.
+
+**2. Membuat File Koneksi:**
+
+- Buat file baru dengan nama `koneksi.php` di folder project Anda.
+- Masukkan kode berikut:
+
+```php
+<?php
+
+$servername = "localhost";
+$username = "root";
+$password = "";
+$dbname = "nama_database_anda";
+
+// Create connection
+$conn = new mysqli($servername, $username, $password, $dbname);
+
+// Check connection
+if ($conn->connect_error) {
+  die("Connection failed: " . $conn->connect_error);
+}
+
+?>
+```
+
+**3. Contoh Penggunaan Koneksi:**
+
+- Buat file baru dengan nama `contoh.php` di folder project Anda.
+- Masukkan kode berikut:
+
+```php
+<?php
+
+include "koneksi.php";
+
+// Membangun query untuk select data
+$sql = "SELECT * FROM tabel_anda";
+
+// Mengambil hasil query
+$result = $conn->query($sql);
+
+// Mengecek hasil query
+if ($result->num_rows > 0) {
+  // Menampilkan data dalam bentuk tabel
+  echo "<table> <tr><th>Nama</th><th>Email</th></tr>";
+  while ($row = $result->fetch_assoc()) {
+    echo "<tr> <td>" . $row["nama"] . "</td> <td>" . $row["email"] . "</td> </tr>";
+  }
+  echo "</table>";
+} else {
+  echo "Tidak ada data ditemukan";
+}
+
+$conn->close();
+
+?>
+```
+
+**4. Menjalankan Script:**
+
+- Buka browser web Anda dan akses file `contoh.php`.
+
+**Catatan:**
+
+- Ganti `nama_database_anda`, `username`, dan `password` dengan konfigurasi database Anda.
+- Anda dapat memodifikasi kode contoh untuk melakukan operasi CRUD (Create, Read, Update, Delete) pada database.
+
+**Permasalahan Umum:**
+
+- Pastikan Anda telah mengaktifkan ekstensi mysqli di PHP.ini.
+- Periksa kembali konfigurasi database Anda (nama database, username, dan password).
+- Pastikan file `koneksi.php` dan `contoh.php` berada di folder yang sama.
+
+**Solusi:**
+
+- Buka file php.ini dan cari baris `extension=mysqli.dll`. Pastikan baris tersebut tidak dikomentari.
+- Periksa kembali konfigurasi database Anda di phpMyAdmin.
+- Pindahkan file `koneksi.php` dan `contoh.php` ke folder yang sama.
+
 ## Contoh CRUD PHP
 
 **CRUD** adalah singkatan dari **Create, Read, Update, Delete** yang merupakan operasi dasar untuk pengelolaan data dalam aplikasi web. Berikut contoh implementasi CRUD menggunakan PHP dan database MySQL:
@@ -292,3 +408,9 @@ $conn->close();
 ```
 
 **Link belajar PHP: https://www.w3schools.com/php/**
+
+**Sumber belajar:**
+
+- [https://www.petanikode.com/tutorial-php-mysql/](https://www.petanikode.com/tutorial-php-mysql/)
+- [https://www.codepolitan.com/tutorial-membuat-crud-php-dengan-mysql-59897c72d8470/](https://www.codepolitan.com/tutorial-membuat-crud-php-dengan-mysql-59897c72d8470/)
+- [https://www.malasngoding.com/membuat-crud-dengan-php-dan-mysqli-input-data/](https://www.malasngoding.com/membuat-crud-dengan-php-dan-mysqli-input-data/)
