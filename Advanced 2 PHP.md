@@ -1,4 +1,4 @@
-# **Apa itu PHP**
+# **Apa itu PHP?**
 
 PHP, yang merupakan singkatan dari **Hypertext Preprocessor**, adalah bahasa pemrograman **open source** yang banyak digunakan untuk pengembangan web. Artinya, PHP gratis untuk diunduh dan digunakan oleh siapa saja, dan kodenya tersedia untuk umum untuk dilihat dan dimodifikasi.
 
@@ -10,13 +10,11 @@ PHP digunakan untuk membuat berbagai macam aplikasi web, termasuk:
 - **Aplikasi web interaktif:** PHP dapat digunakan untuk membuat aplikasi web yang memungkinkan pengguna untuk berinteraksi dengan data, seperti formulir pendaftaran, keranjang belanja, dan forum online.
 - **Sistem manajemen konten (CMS):** Banyak CMS populer, seperti WordPress, dibangun menggunakan PHP.
 
-#
-
-## **Dasar Pemrograman PHP**
+## Dasar Pemrograman PHP
 
 Berikut adalah beberapa dasar pemrograman PHP dan contohnya:
 
-**1. Variabel dan Tipe Data**
+### **1. Variabel dan Tipe Data**
 
 - Variabel digunakan untuk menyimpan data.
 - Variabel diawali dengan tanda `$`.
@@ -31,7 +29,7 @@ $isMale = true; // Tipe data boolean
 $hobi = ["Membaca", "Menulis", "Coding"]; // Tipe data array
 ```
 
-**2. Operator**
+### **2. Operator**
 
 - Operator digunakan untuk melakukan operasi matematika dan logika.
 - Contoh operator: `+`, `-`, `*`, `/`, `==`, `!=`, `&&`, dan `||`.
@@ -51,7 +49,7 @@ $and = true && false; // Operator AND
 $or = true || false; // Operator OR
 ```
 
-**3. Kontrol Percabangan**
+### **3. Kontrol Percabangan**
 
 - Kontrol percabangan digunakan untuk menentukan alur program.
 - Pernyataan `if`, `else`, dan `switch` digunakan untuk kontrol percabangan.
@@ -63,12 +61,29 @@ $nilai = 10;
 
 if ($nilai >= 8) {
   echo "Nilai Anda A";
-} else {
+} elseif ($nilai >= 6) {
   echo "Nilai Anda B";
+} else {
+  echo "Nilai Anda C";
 }
 ```
 
-**4. Perulangan**
+```php
+$hari = "Senin";
+
+switch ($hari) {
+  case "Senin":
+    echo "Hari ini Senin";
+    break;
+  case "Selasa":
+    echo "Hari ini Selasa";
+    break;
+  default:
+    echo "Hari ini bukan Senin atau Selasa";
+}
+```
+
+### **4. Perulangan**
 
 - Perulangan digunakan untuk mengulang kode beberapa kali.
 - Pernyataan `for`, `while`, dan `do while` digunakan untuk perulangan.
@@ -81,7 +96,25 @@ for ($i = 0; $i < 5; $i++) {
 }
 ```
 
-**5. Array**
+```php
+$i = 0;
+
+while ($i < 5) {
+  echo "Hello World! ($i) <br>";
+  $i++;
+}
+```
+
+```php
+$i = 0;
+
+do {
+  echo "Hello World! ($i) <br>";
+  $i++;
+} while ($i < 5);
+```
+
+### **5. Array**
 
 - Array digunakan untuk menyimpan kumpulan data.
 - Array dapat diakses dengan menggunakan indeks.
@@ -94,7 +127,7 @@ $mahasiswa = ["Bard", "John Doe", "Jane Doe"];
 echo $mahasiswa[0]; // Mencetak "Bard"
 ```
 
-**6. Database**
+### **6. Database**
 
 - PHP dapat digunakan untuk terhubung ke database.
 - Database digunakan untuk menyimpan data secara permanen.
@@ -130,7 +163,7 @@ while ($row = $result->fetch_assoc()) {
 }
 ```
 
-**7. Formulir**
+### **7. Formulir**
 
 - Formulir digunakan untuk mengumpulkan data dari pengguna.
 - PHP dapat digunakan untuk memproses data formulir.
@@ -168,12 +201,12 @@ $email = $_POST["email"];
 
 ## Cara Menjalankan File PHP di XAMPP
 
-**Persiapan:**
+### **Persiapan:**
 
 1. **Pastikan XAMPP Berjalan:** Pastikan XAMPP sudah terinstal dan berjalan di komputer Anda. Anda dapat memverifikasinya dengan membuka **XAMPP Control Panel**. Modul Apache dan MySQL harus dalam keadaan aktif (biasanya ditandai dengan tombol hijau).
 2. **Temukan File PHP Anda:** Simpan file PHP Anda dengan ekstensi `.php` di dalam folder di direktori instalasi XAMPP Anda. Direktori root dokumen default untuk XAMPP adalah `C:\xampp\htdocs` pada sistem Windows.
 
-**Menjalankan Script:**
+### **Menjalankan Script:**
 
 1. **Buka Peramban Web Anda:** Buka peramban web pilihan Anda.
 2. **Akses File di Bilah Alamat:** Di bilah alamat, ketik `http://localhost/nama_file_anda.php` (ganti `nama_file_anda.php` dengan nama file PHP script Anda).
@@ -182,12 +215,12 @@ $email = $_POST["email"];
 
 3. **Tekan Enter:** Tekan Enter pada keyboard Anda.
 
-**Penjelasan:**
+### **Penjelasan:**
 
 - Dengan memasukkan `http://localhost/` di bilah alamat, Anda memberitahu peramban untuk mengakses situs web default yang dihosting oleh server Apache XAMPP.
 - Jalur tambahan (`/nama_file_anda.php`) menentukan file PHP spesifik yang ingin Anda jalankan.
 
-**Catatan Tambahan:**
+### **Catatan Tambahan:**
 
 - XAMPP secara otomatis menguraikan kode PHP saat Anda mengakses file dengan ekstensi `.php` melalui `localhost`.
 - Anda dapat mengatur file proyek Anda di dalam subfolder di bawah direktori root. Sesuaikan saja jalurnya di bilah alamat sesuai dengan itu (contohnya, `http://localhost/proyek_saya/nama_file_anda.php`).
@@ -195,16 +228,14 @@ $email = $_POST["email"];
 
 ## Menghubungkan PHP dengan MySQL di XAMPP
 
-**Langkah-langkah:**
-
-**1. Persiapan:**
+### **1. Persiapan:**
 
 - Pastikan XAMPP sudah terinstal di komputer Anda.
 - Jalankan XAMPP dan pastikan Apache dan MySQL sudah aktif.
 - Buat database MySQL baru di phpMyAdmin.
 - Catat nama database, username, dan password yang Anda gunakan.
 
-**2. Membuat File Koneksi:**
+### **2. Membuat File Koneksi:**
 
 - Buat file baru dengan nama `koneksi.php` di folder project Anda.
 - Masukkan kode berikut:
@@ -228,7 +259,7 @@ if ($conn->connect_error) {
 ?>
 ```
 
-**3. Contoh Penggunaan Koneksi:**
+### **3. Contoh Penggunaan Koneksi:**
 
 - Buat file baru dengan nama `contoh.php` di folder project Anda.
 - Masukkan kode berikut:
@@ -261,7 +292,7 @@ $conn->close();
 ?>
 ```
 
-**4. Menjalankan Script:**
+### **4. Menjalankan Script:**
 
 - Buka browser web Anda dan akses file `contoh.php`.
 
@@ -286,7 +317,7 @@ $conn->close();
 
 **CRUD** adalah singkatan dari **Create, Read, Update, Delete** yang merupakan operasi dasar untuk pengelolaan data dalam aplikasi web. Berikut contoh implementasi CRUD menggunakan PHP dan database MySQL:
 
-**1. Koneksi Database:**
+### **1. Koneksi Database:**
 
 ```php
 <?php
@@ -307,7 +338,7 @@ if ($conn->connect_error) {
 ?>
 ```
 
-**2. Create (Membuat Data Baru):**
+### **2. Create (Membuat Data Baru):**
 
 ```php
 <?php
@@ -331,7 +362,7 @@ $conn->close();
 ?>
 ```
 
-**3. Read (Menampilkan Data):**
+### **3. Read (Menampilkan Data):**
 
 ```php
 <?php
@@ -359,7 +390,7 @@ $conn->close();
 ?>
 ```
 
-**4. Update (Mengubah Data):**
+### **4. Update (Mengubah Data):**
 
 ```php
 <?php
@@ -384,7 +415,7 @@ $conn->close();
 ?>
 ```
 
-**5. Delete (Menghapus Data):**
+### **5. Delete (Menghapus Data):**
 
 ```php
 <?php
@@ -409,7 +440,7 @@ $conn->close();
 
 **Link belajar PHP: https://www.w3schools.com/php/**
 
-**Sumber belajar:**
+## **Sumber belajar:**
 
 - [https://www.petanikode.com/tutorial-php-mysql/](https://www.petanikode.com/tutorial-php-mysql/)
 - [https://www.codepolitan.com/tutorial-membuat-crud-php-dengan-mysql-59897c72d8470/](https://www.codepolitan.com/tutorial-membuat-crud-php-dengan-mysql-59897c72d8470/)
