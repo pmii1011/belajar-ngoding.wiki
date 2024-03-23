@@ -7,7 +7,7 @@
   - [Cara Pull Request](https://github.com/pmii1011/belajar-ngoding/wiki/Basic-Cara-Pull-Request)
 
 * Beginner
-  - [HTML, CSS](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-1-HTML,-CSS,-Javascript)
+  - [HTML, CSS](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-1-HTML-dan-CSS)
   - [Wordpress](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-2-Wordpress)
   - [Assignment 1](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-Assignment-1)
 
