@@ -86,6 +86,10 @@ GitHub memungkinkan Anda untuk melacak masalah atau fitur yang perlu dikerjakan 
 
 Git dan GitHub adalah alat yang luar biasa dalam dunia pengembangan perangkat lunak. Mereka memungkinkan kolaborasi yang efisien, pelacakan perubahan kode, dan pengelolaan proyek dengan baik. Dengan pemahaman yang baik tentang Git dan GitHub, Anda dapat menjadi pengembang yang lebih terampil dan efisien dalam bekerja dalam tim atau sendiri. Jangan ragu untuk mengembangkan keterampilan Anda dengan berlatih dan berkontribusi pada proyek-proyek open source.
 
+<hr>
+**Referensi**
+1. https://davidjcastner.github.io/git-tutorial/
+
 # Bootstrap: Panduan Lengkap untuk Pengembangan Web Responsif
 
 Dalam era digital yang terus berkembang, pengembangan web responsif adalah suatu keharusan. Bootstrap adalah kerangka kerja front-end yang populer yang memungkinkan pengembang untuk dengan mudah membuat situs web yang menarik dan responsif. Dalam panduan ini, kita akan menjelaskan secara rinci tentang Bootstrap, bagaimana menggunakannya, dan mengapa itu penting dalam pengembangan web modern.
