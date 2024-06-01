@@ -1,4 +1,4 @@
-# Wordpress
+# Dasar Wordpress
 
 ## Pengenalan WordPress
 ![Logo Wordpress](https://s.w.org/style/images/about/WordPress-logotype-standard.png)

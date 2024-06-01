@@ -16,7 +16,7 @@ Kelas ini ditujukan untuk yang ingin membuat website sederhana dengan fungsi yan
 
 ### Daftar Materi
 - [HTML, CSS](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-1-HTML-dan-CSS)
-- [Wordpress](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-2-Wordpress)
+- [Dasar Wordpress](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-2-Dasar-Wordpress)
 
 ### Daftar Tugas
 - [Assignment 1](https://github.com/pmii1011/belajar-ngoding/wiki/Beginner-Assignment-1)
