@@ -254,6 +254,101 @@ Keunggulan Laravel
 - Basis Data dan Eloquent: Laravel memiliki sistem basis data yang kuat dan fitur ORM (Object-Relational Mapping) bernama Eloquent, yang memudahkan pengelolaan dan interaksi dengan basis data.
 - Migrasi: Fitur migrasi memungkinkan Anda mengelola skema basis data secara programatik, sehingga mudah untuk mengontrol perubahan basis data di berbagai lingkungan.
 
+### Konsep MVC dalam Laravel
+Konsep MVC (Model-View-Controller) adalah salah satu arsitektur perangkat lunak yang paling populer untuk pengembangan aplikasi web. Laravel, sebagai framework PHP, mengikuti pola MVC untuk memisahkan logika aplikasi dari tampilan dan data. 
+
+![MVC Diagram](assets/Cara-Kerja-MVC.jpg)
+
+Mari kita bahas masing-masing komponen dalam konteks Laravel:
+
+#### 1. Model
+
+**Fungsi:**
+- Model bertanggung jawab untuk mengelola data dan logika bisnis aplikasi.
+- Menghubungkan aplikasi dengan database dan memproses data sebelum disajikan ke pengguna atau setelah diterima dari pengguna.
+
+**Contoh di Laravel:**
+- Model di Laravel biasanya merupakan kelas yang berada di direktori `app/Models`.
+- Laravel menggunakan Eloquent ORM (Object-Relational Mapping) untuk bekerja dengan database, yang memungkinkan Anda berinteraksi dengan tabel database seolah-olah mereka adalah objek.
+
+**Contoh Kode:**
+```php
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Post extends Model
+{
+    // Model Post mewakili tabel 'posts' dalam database
+    protected $table = 'posts';
+
+    // Menentukan kolom yang dapat diisi
+    protected $fillable = ['title', 'content'];
+}
+```
+
+#### 2. View
+
+**Fungsi:**
+- View bertanggung jawab untuk menampilkan data kepada pengguna.
+- Mengambil data dari controller dan menampilkannya dalam format yang diinginkan, biasanya HTML.
+
+**Contoh di Laravel:**
+- View di Laravel menggunakan Blade templating engine dan berada di direktori `resources/views`.
+- Blade memungkinkan Anda untuk menggunakan sintaks sederhana untuk menyisipkan variabel PHP, mengontrol struktur, dan membuat layout.
+
+**Contoh Kode:**
+```blade
+<!-- resources/views/posts/index.blade.php -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>List of Posts</title>
+</head>
+<body>
+    <h1>Posts</h1>
+    <ul>
+        @foreach ($posts as $post)
+            <li>{{ $post->title }}</li>
+        @endforeach
+    </ul>
+</body>
+</html>
+```
+
+#### 3. Controller
+
+**Fungsi:**
+- Controller bertanggung jawab untuk menerima input dari pengguna, memprosesnya melalui model, dan mengembalikan hasilnya ke view.
+- Mengatur alur aplikasi dan menentukan apa yang harus dilakukan saat sebuah URL diakses.
+
+**Contoh di Laravel:**
+- Controller di Laravel berada di direktori `app/Http/Controllers`.
+- Menggunakan Artisan CLI, Anda dapat membuat controller dengan mudah.
+
+**Contoh Kode:**
+```php
+namespace App\Http\Controllers;
+
+use App\Models\Post;
+use Illuminate\Http\Request;
+
+class PostController extends Controller
+{
+    // Method untuk menampilkan daftar postingan
+    public function index()
+    {
+        // Mengambil semua data postingan
+        $posts = Post::all();
+        
+        // Mengirim data ke view 'posts.index'
+        return view('posts.index', compact('posts'));
+    }
+}
+```
+
+Dengan memahami konsep MVC dan bagaimana implementasinya dalam Laravel, Anda dapat membangun aplikasi web yang lebih terstruktur, efisien, dan mudah untuk dikelola serta dikembangkan.
+
 ## Bagian 2: Mulai dengan Laravel
 
 ### Instalasi Laravel
@@ -268,9 +363,9 @@ composer create-project --prefer-dist laravel/laravel nama-proyek
 
 Struktur proyek Laravel sudah terstruktur dengan baik, dengan direktori-direktori penting seperti app (kode aplikasi), resources (tampilan dan sumber daya), dan routes (rute aplikasi).
 
-### Menjalankan Server Pembangunan
+### Menjalankan Server Development
 
-Anda dapat menjalankan server pembangunan bawaan PHP untuk mengakses proyek Laravel Anda secara lokal:
+Anda dapat menjalankan server development bawaan PHP untuk mengakses proyek Laravel Anda secara lokal:
 
 ```bash
 php artisan serve
